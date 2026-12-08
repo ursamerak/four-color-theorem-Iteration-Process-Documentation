@@ -1,5 +1,9 @@
 # History
 
+### 2026-12-09 Update
+- [An Euler–Curvature Obstruction to Double-Involution and Incidence-Graph Proofs of the Four Color Theorem](https://github.com/ursamerak/four-color-theorem-Iteration-Process-Documentation/blob/main/Euler%20Curvature%20Obstruction%204ct.pdf)  
+  Proves via Euler-characteristic invariants (torus non-contractible loop test, branch-cut frustrated edges, and zero interior Gauss–Bonnet curvature) and the minimal non-bipartite counterexample $K_3 \square K_2$ that standard planar incidence graphs, subdivisions, and Barnette-style double-involution schemes cannot bypass the global non-locality of Kempe chains in the Four Color Theorem.
+
 ## 2026/12/08 Update
 
 * [A Symmetric-Operadic Obstruction to Algebraic Proofs of Kauffman's Cross-Product Four Color Theorem](https://github.com/ursamerak/four-color-theorem-Iteration-Process-Documentation/blob/main/Symmetric%20Operadic%20Obstruction%204ct.pdf)
